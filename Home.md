@@ -7,7 +7,7 @@ This project receives any type of video format and sends it chunk by chunk to th
 
 First, you have to install the package in the terminal of your project
 
-$$  pip install ChunkUpload  $$
+  pip install ChunkUpload  
 
 Use the code above to install
 
