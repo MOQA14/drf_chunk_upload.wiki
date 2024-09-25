@@ -1,4 +1,4 @@
-Welcome to the drf_chunk_upload wiki!
+##  Welcome to the drf_chunk_upload wiki!  ##
 
 In this project, our team's intention is to make the process of uploading large files faster and easier for users.
 This project receives any type of video format and sends it chunk by chunk to the server. This type of file sending transfers less load to the server and increases the upload speed.
